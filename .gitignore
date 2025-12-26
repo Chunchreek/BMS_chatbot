@@ -1,0 +1,23 @@
+BackEnd/venv/
+BackEnd/.env
+BackEnd/.env.*
+BackEnd/**/.env
+BackEnd/**/.env.*
+BackEnd/__pycache__/
+BackEnd/**/__pycache__/
+
+# Frontend
+FrontEnd/node_modules/
+FrontEnd/dist/
+FrontEnd/build/
+FrontEnd/.vite/
+FrontEnd/.env
+FrontEnd/.env.local
+FrontEnd/.env.*.local
+FrontEnd/__MACOSX/
+FrontEnd/uploads/
+FrontEnd/.DS_Store
+FrontEnd/*.log
+FrontEnd/.vscode/
+FrontEnd/.idea/
+

@@ -1,0 +1,35 @@
+{
+    "relations": [
+      "supports_chemistry",
+      "supports_strings",
+      "has_current_rating",
+      "has_voltage_range",
+      "supports_communication",
+      "supports_function",
+      "has_dimension",
+      "has_internal_resistance",
+      "has_operating_temperature",
+      "has_protection",
+      "disables_with",
+      "resumes_when_below",
+      "activates_with",
+      "resumes_when_above",
+      "activates",
+      "applied_in",
+      "contains_component",
+      "manages",
+      "has_feature",
+      "uses_parameter",
+      "supports_mode",
+      "has_component",
+      "has_connection",
+      "includes_component",
+      "manages_parameter",
+      "has_port_type",
+      "supports_parameter",
+      "has_function",
+      "has_parameter",
+      "has_recovery"
+    ]
+  }
+  

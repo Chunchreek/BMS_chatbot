@@ -1,0 +1,3 @@
+Design a battery pack with a total voltage of 30.2V, capacity 45Ah, standard charging rate 0.5C ,discharging rate of 0.2C, charging operating temperature range 0°C to 45°C,discharging operating temperature range -20°C to 60°C, rack size 600×450×900 mm, and safety requirement of UL 1642,UN 38.3.
+
+Design a battery pack with discharging and charging temperature between 30 to 60 degree celsius, standard current rating of 0.5C for both charging and discharging, total voltage of 46V, capacity of 120Ah, with safety standard of Built-in Anti explosion protection and available size of Rack is 300x500x700mm

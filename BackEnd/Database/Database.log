@@ -1,0 +1,372 @@
+2025-07-13 16:13:04,192 - INFO - Logger initialized. Logging to D:\Desktop\Projects\BMS\Database\Database.log
+2025-07-13 16:13:30,767 - INFO - Logger initialized. Logging to D:\Desktop\Projects\BMS\Database\Database.log
+2025-07-13 16:13:44,090 - INFO - Logger initialized. Logging to D:\Desktop\Projects\BMS\Database\Database.log
+2025-07-13 16:13:45,385 - INFO - Reading BMS text from: D:\Desktop\Projects\BMS\JBD Smart bms 3S 4S 100A 120A 150A.txt
+2025-07-13 16:13:45,397 - INFO - Generating chunks from BMS text...
+2025-07-13 16:13:57,352 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:13:57,352 - INFO - Extracting entities and relations...
+2025-07-13 16:14:25,936 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:14:26,216 - INFO - Filtering extracted entities against existing store...
+2025-07-13 16:14:26,219 - INFO - Filtering and updating entity references...
+2025-07-13 16:14:26,219 - INFO - New entity found: '3S or 4S' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'LiFePO4' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Same port connection' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Lithium battery pack' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Bluetooth (BT)' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'RS485' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'UART' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Heating function' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Communication protocol' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: '232mm x 105mm x 20mm' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Short circuit protection' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Charge protection' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Discharge protection' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Internal resistance (<10mΩ)' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Charge voltage (14.4V)' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Current rating (150A)' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Voltage range (9.2V-15.0V)' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Charge overcurrent protection (160-200A)' — adding to storage.
+2025-07-13 16:14:26,219 - INFO - New entity found: 'Operational temperature' — adding to storage.
+2025-07-13 16:14:26,232 - INFO - Entity 'Discharge protection' already exists. Using stored version.
+2025-07-13 16:14:26,232 - INFO - New entity found: 'Overcharge protection' — adding to storage.
+2025-07-13 16:14:26,232 - INFO - New entity found: 'MOS tube' — adding to storage.
+2025-07-13 16:14:26,232 - INFO - New entity found: 'Recovery voltage' — adding to storage.
+2025-07-13 16:14:26,232 - INFO - New entity found: 'Charging delay' — adding to storage.
+2025-07-13 16:14:26,232 - INFO - Entity 'Overcharge protection' already exists. Using stored version.
+2025-07-13 16:14:26,236 - INFO - Entity 'Recovery voltage' already exists. Using stored version.
+2025-07-13 16:14:26,239 - INFO - Entity 'MOS tube' already exists. Using stored version.
+2025-07-13 16:14:26,240 - INFO - New entity found: 'Over-discharge protection' — adding to storage.
+2025-07-13 16:14:26,240 - INFO - Entity 'MOS tube' already exists. Using stored version.
+2025-07-13 16:14:26,241 - INFO - New entity found: 'Load lock circuit' — adding to storage.
+2025-07-13 16:14:26,241 - INFO - New entity found: 'Discharge delay' — adding to storage.
+2025-07-13 16:14:26,242 - INFO - Entity 'Over-discharge protection' already exists. Using stored version.
+2025-07-13 16:14:26,243 - INFO - Entity 'MOS tube' already exists. Using stored version.
+2025-07-13 16:14:26,243 - INFO - New entity found: 'Overcurrent protection' — adding to storage.
+2025-07-13 16:14:26,243 - INFO - Entity 'MOS tube' already exists. Using stored version.
+2025-07-13 16:14:26,243 - INFO - Entity 'Load lock circuit' already exists. Using stored version.
+2025-07-13 16:14:26,243 - INFO - Entity 'Overcurrent protection' already exists. Using stored version.
+2025-07-13 16:14:26,243 - INFO - Entity 'MOS tube' already exists. Using stored version.
+2025-07-13 16:14:26,243 - INFO - Generating and executing Cypher queries...
+2025-07-13 16:14:29,454 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:14:35,391 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:14:41,257 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:14:45,759 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:14:52,742 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:14:57,056 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:15:02,862 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:15:06,041 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:15:16,499 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:15:18,908 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:15:22,420 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:15:24,515 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:15:24,695 - INFO - Graph writing completed, Cypher query saved and database session closed.
+2025-07-13 16:16:00,837 - INFO - Reading BMS text from: D:\Desktop\Projects\BMS\JBD Smart BMS 8~21S 8S 16S 80A 100A.txt
+2025-07-13 16:16:00,854 - INFO - Generating chunks from BMS text...
+2025-07-13 16:16:08,761 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:16:08,766 - INFO - Extracting entities and relations...
+2025-07-13 16:16:34,590 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:16:34,875 - INFO - Filtering extracted entities against existing store...
+2025-07-13 16:16:34,875 - INFO - Filtering and updating entity references...
+2025-07-13 16:16:34,875 - INFO - New entity found: 'BMS' — adding to storage.
+2025-07-13 16:16:34,875 - INFO - New entity found: '8S–21S' — adding to storage.
+2025-07-13 16:16:34,875 - INFO - New entity found: 'Li-ion' — adding to storage.
+2025-07-13 16:16:34,875 - INFO - New entity found: 'Lithium polymer' — adding to storage.
+2025-07-13 16:16:34,875 - INFO - Entity 'LiFePO4' already exists. Using stored version.
+2025-07-13 16:16:34,875 - INFO - New entity found: 'Overvoltage protection' — adding to storage.
+2025-07-13 16:16:34,875 - INFO - New entity found: 'Undervoltage protection' — adding to storage.
+2025-07-13 16:16:34,875 - INFO - Entity 'Overcurrent protection' already exists. Using stored version.
+2025-07-13 16:16:34,875 - INFO - Entity 'Short circuit protection' already exists. Using stored version.
+2025-07-13 16:16:34,890 - INFO - New entity found: 'Balance function' — adding to storage.
+2025-07-13 16:16:34,890 - INFO - New entity found: 'Equalization current' — adding to storage.
+2025-07-13 16:16:34,890 - INFO - New entity found: 'Sleep function' — adding to storage.
+2025-07-13 16:16:34,890 - INFO - New entity found: 'Temperature probe' — adding to storage.
+2025-07-13 16:16:34,890 - INFO - Entity 'UART' already exists. Using stored version.
+2025-07-13 16:16:34,890 - INFO - Entity 'Bluetooth (BT)' already exists. Using stored version.
+2025-07-13 16:16:34,896 - INFO - Entity 'RS485' already exists. Using stored version.
+2025-07-13 16:16:34,897 - INFO - New entity found: 'CAN' — adding to storage.
+2025-07-13 16:16:34,897 - INFO - New entity found: 'Current rating' — adding to storage.
+2025-07-13 16:16:34,899 - INFO - Entity '8S–21S' already exists. Using stored version.
+2025-07-13 16:16:34,899 - INFO - New entity found: 'Voltage range' — adding to storage.
+2025-07-13 16:16:34,899 - INFO - Entity 'Same port connection' already exists. Using stored version.
+2025-07-13 16:16:34,899 - INFO - New entity found: '2 OZ copper thickness PCB' — adding to storage.
+2025-07-13 16:16:34,899 - INFO - Generating and executing Cypher queries...
+2025-07-13 16:16:40,324 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:16:46,715 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:16:48,980 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:16:50,893 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:16:53,280 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:16:56,508 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:17:02,573 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:17:07,259 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:17:07,456 - INFO - Graph writing completed, Cypher query saved and database session closed.
+2025-07-13 16:19:14,625 - INFO - Reading BMS text from: D:\Desktop\Projects\BMS\JBD Smart BMS 7~21S 8S 16S 20S 200A.txt
+2025-07-13 16:19:14,644 - INFO - Generating chunks from BMS text...
+2025-07-13 16:19:25,899 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:19:25,912 - INFO - Extracting entities and relations...
+2025-07-13 16:20:19,903 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:20,250 - INFO - Filtering extracted entities against existing store...
+2025-07-13 16:20:20,250 - INFO - Filtering and updating entity references...
+2025-07-13 16:20:20,250 - INFO - Entity 'BMS' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - New entity found: '7~21S' — adding to storage.
+2025-07-13 16:20:20,250 - INFO - Entity 'LiFePO4' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - Entity 'Li-ion' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - New entity found: 'Front-end acquisition chip' — adding to storage.
+2025-07-13 16:20:20,250 - INFO - New entity found: 'MCU' — adding to storage.
+2025-07-13 16:20:20,250 - INFO - Entity 'Same port connection' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - Entity 'Current rating' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - New entity found: 'Battery voltage' — adding to storage.
+2025-07-13 16:20:20,250 - INFO - Entity '7~21S' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - Entity 'Sleep function' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - New entity found: 'Circuit resistance' — adding to storage.
+2025-07-13 16:20:20,250 - INFO - Entity 'Sleep function' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - New entity found: 'Relay' — adding to storage.
+2025-07-13 16:20:20,250 - INFO - New entity found: 'Pre-charge discharge circuit' — adding to storage.
+2025-07-13 16:20:20,250 - INFO - Entity 'Relay' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - Entity 'Overcharge protection' already exists. Using stored version.
+2025-07-13 16:20:20,250 - INFO - New entity found: 'Protection recovery' — adding to storage.
+2025-07-13 16:20:20,250 - INFO - Entity 'Over-discharge protection' already exists. Using stored version.
+2025-07-13 16:20:20,265 - INFO - Entity 'Protection recovery' already exists. Using stored version.
+2025-07-13 16:20:20,265 - INFO - Entity 'Overcurrent protection' already exists. Using stored version.
+2025-07-13 16:20:20,265 - INFO - Entity 'Protection recovery' already exists. Using stored version.
+2025-07-13 16:20:20,269 - INFO - Entity 'Overcurrent protection' already exists. Using stored version.
+2025-07-13 16:20:20,269 - INFO - Entity 'Protection recovery' already exists. Using stored version.
+2025-07-13 16:20:20,270 - INFO - Entity 'Operational temperature' already exists. Using stored version.
+2025-07-13 16:20:20,270 - INFO - Entity 'Protection recovery' already exists. Using stored version.
+2025-07-13 16:20:20,271 - INFO - Entity 'Balance function' already exists. Using stored version.
+2025-07-13 16:20:20,271 - INFO - New entity found: 'Capacity calculation' — adding to storage.
+2025-07-13 16:20:20,271 - INFO - Entity 'UART' already exists. Using stored version.
+2025-07-13 16:20:20,271 - INFO - Entity 'Bluetooth (BT)' already exists. Using stored version.
+2025-07-13 16:20:20,271 - INFO - Entity 'RS485' already exists. Using stored version.
+2025-07-13 16:20:20,271 - INFO - Entity 'Operational temperature' already exists. Using stored version.
+2025-07-13 16:20:20,271 - INFO - New entity found: 'Physical dimensions' — adding to storage.
+2025-07-13 16:20:20,271 - INFO - Generating and executing Cypher queries...
+2025-07-13 16:20:29,735 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:33,456 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:36,505 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:40,198 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:43,039 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:46,252 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:50,588 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:53,303 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:56,716 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:20:59,562 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:21:04,490 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:21:07,187 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:21:09,106 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:21:11,856 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:21:15,829 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:21:16,621 - INFO - Graph writing completed, Cypher query saved and database session closed.
+2025-07-13 16:32:44,465 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:32:45,640 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:32:49,611 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:34:08,549 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:34:09,959 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:34:11,064 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:34:43,410 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:34:44,827 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:34:45,878 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:57:10,123 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:58:13,227 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 16:58:54,543 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:05:10,179 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:05:11,059 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:05:12,275 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:07:02,260 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:07:03,167 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:07:04,148 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:10:05,483 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:10:06,447 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:10:07,500 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:12:46,201 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:12:46,981 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:12:48,061 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:13:20,920 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:13:25,224 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:13:27,124 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:14:27,595 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:14:28,489 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:14:30,152 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:16:39,027 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:16:39,996 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:16:41,333 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:20:35,606 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:20:36,540 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:20:37,554 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:21:00,288 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:21:01,205 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:21:02,338 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:22:11,155 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:22:12,174 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 17:22:13,675 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:46:54,766 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:46:55,692 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:46:57,257 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:48:18,037 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:48:18,932 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:48:20,363 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:49:24,936 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:49:26,076 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:49:28,871 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:51:53,767 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:51:54,726 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 22:51:55,918 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:00:23,300 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:00:25,253 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:00:27,911 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:02:10,830 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:02:12,153 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:02:17,174 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:02:37,554 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:02:38,567 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:02:45,929 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:03:10,901 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:03:12,161 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:03:15,638 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:03:44,073 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:03:44,991 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:03:47,893 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:04:31,281 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:04:32,330 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:04:42,676 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:06:28,198 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:06:30,095 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:06:33,682 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:07:20,384 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:07:21,803 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:07:26,711 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:08:01,698 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:08:02,664 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-13 23:08:07,884 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 00:55:40,279 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 00:55:41,314 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 00:55:43,365 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:06:47,016 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:06:47,930 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:10:59,009 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:11:00,326 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:18:14,425 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:18:15,395 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:18:37,942 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:18:38,875 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:18:40,120 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.UnknownLabelWarning} {category: UNRECOGNIZED} {title: The provided label is not in the database.} {description: One of the labels in your query is not available in the database, make sure you didn't misspell it or that the label is available when you run this statement in your application (the missing label name is: UART)} {position: line: 1, column: 51, offset: 50} for query: 'MATCH (source)-[:supports_communication]->(target:UART) RETURN source'
+2025-07-14 01:19:15,844 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:19:16,873 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:19:18,097 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.UnknownLabelWarning} {category: UNRECOGNIZED} {title: The provided label is not in the database.} {description: One of the labels in your query is not available in the database, make sure you didn't misspell it or that the label is available when you run this statement in your application (the missing label name is: UART)} {position: line: 1, column: 51, offset: 50} for query: 'MATCH (source)-[:supports_communication]->(target:UART) RETURN source'
+2025-07-14 01:25:04,163 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:25:05,853 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:29:17,752 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:29:18,583 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:30:15,814 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:30:18,031 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:32:09,474 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:32:10,534 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:34:32,723 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:42:56,691 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:45:26,529 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:47:44,117 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:51:46,742 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:52:39,829 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:52:58,510 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:53:12,278 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 01:57:56,364 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:02:29,346 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:02:45,851 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:30:53,777 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:30:55,156 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:00,970 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:01,854 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:04,153 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:05,087 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:06,244 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:07,238 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:33,738 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:34,759 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:39,791 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:40,655 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:41,935 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:31:42,790 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:22,655 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:23,944 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:26,191 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:27,174 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:29,415 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:30,528 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:31,479 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:54,141 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:32:55,258 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:00,149 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:00,977 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:03,142 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:04,527 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:05,441 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:06,479 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:07,395 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:08,529 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:09,897 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:33:10,908 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:36:17,853 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:36:20,155 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:36:22,943 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:36:23,783 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:36:25,785 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:36:26,652 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:36:27,785 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:23,926 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:24,809 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:28,438 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:29,342 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:31,641 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:33,187 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:34,319 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:35,222 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:36,258 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:37,224 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:38,310 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:39,242 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:40,255 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:39:47,292 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:27,963 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:28,878 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:31,376 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:32,409 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:34,663 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:36,312 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:37,848 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:38,859 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:39,859 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:41:50,325 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:43:52,867 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:43:53,802 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:43:55,813 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:43:57,681 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:44:57,870 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:44:58,786 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:04,518 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:06,098 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:08,434 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:09,269 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:10,318 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:11,168 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:12,734 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:13,853 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:15,004 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:15,933 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:16,819 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:45:21,238 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:41,826 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:43,109 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:45,543 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:46,737 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:48,805 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:49,754 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:50,960 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:52,156 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:53,092 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:54,179 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:55,255 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:56,190 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:47:57,141 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 02:48:07,158 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 14:11:39,708 - INFO - Logger initialized. Logging to D:\Desktop\Projects\BMS\Database\Database.log
+2025-07-14 14:11:56,224 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2025-07-14 14:12:02,996 - INFO - HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
